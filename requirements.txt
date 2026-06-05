@@ -1,0 +1,30 @@
+# Core dependencies for DTQN-CARLA implementation
+# Tested with Python 3.7 (required by CARLA 0.9.10)
+
+# Deep Learning
+torch==1.10.1
+torchvision==0.11.2
+
+# CARLA 0.9.10 ships its own python API (.egg or wheel file).
+# Install the egg manually OR pip-install matching version - see README.md.
+# carla==0.9.10            # uncomment if installing the wheel
+
+# RL interface
+gym==0.21.0
+
+# Numerical / scientific
+numpy==1.21.6
+scipy==1.7.3
+
+# Image processing
+opencv-python==4.5.5.64
+Pillow==9.0.1
+
+# Plotting and logging
+matplotlib==3.5.1
+tqdm==4.64.0
+tensorboard==2.8.0
+
+# Utility
+pyyaml==6.0
+pygame==2.1.2     # used by some CARLA examples / manual control
