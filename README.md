@@ -16,6 +16,21 @@ in dense-intersection scenarios.
 ## 1. Project layout
 
 ```
+
+## 2. System view
+
+```mermaid
+flowchart LR
+    A[CARLA camera and state] --> B[CNN spatial encoder]
+    B --> C[Transformer temporal encoder]
+    C --> D[DTQN action values]
+    D --> E[Vehicle control]
+    E --> A
+```
+
+## Reproducibility
+
+Use `requirements.txt`, review the simulator version in the configuration, run `smoke_test.py` before training, and keep checkpoints outside version control. Compare the DTQN and DQN baselines using the evaluation script rather than relying on a single training curve.
 dtqn_carla/
 ├── config.py            # all hyperparameters (Table 2 of the paper)
 ├── carla_env.py         # CARLA wrapper (Gym-style), traffic + sensors + reward
